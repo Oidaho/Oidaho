@@ -1,62 +1,32 @@
+<p align="center">
+  <img src="./assets/header.svg" width="764" alt="Oidaho — Python Backend Developer | Middle + · LLC DNS Technologies">
+</p>
 
-<div align="center">
-    <a href="#">
-        <img src="https://streak-stats.demolab.com?user=Oidaho&theme=apprentice&hide_border=true&border_radius=20&date_format=j%20M%5B%20Y%5D&mode=weekly&card_width=700" alt="GitHub Streak">
-    </a>
-    <!-- <a href="#">
-        <img src="https://github-readme-stats.vercel.app/api?username=Oidaho&show_icons=true&theme=apprentice&border_radius=20&hide_border=true&card_width=700" alt="GitHub Stats">
-    </a>
-    <a href="#">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oidaho&show_icons=true&theme=apprentice&border_radius=20&hide_border=true&card_width=700" alt="GitHub Stats">
-    </a> -->
-</div>
+<p align="center">
+  <a href="https://t.me/Oidaho"><img src="https://img.shields.io/badge/Telegram-24272B?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @Oidaho"></a>
+  <a href="https://vk.com/oidaho"><img src="https://img.shields.io/badge/VKontakte-24272B?style=for-the-badge&amp;logo=vk&amp;logoColor=white" alt="VK @oidaho"></a>
+</p>
 
----
+<h3 align="center">Tech stack</h3>
 
-<div align="center">
-    <h3> 🛠️ Languages, Tools and Technologies </h3>
-</div>
-<div align="center">
-    <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/go/go-original.svg" title="GoLang" alt="GoLang" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML" alt="HTML" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain.svg" title="CSS" alt="CSS" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-plain.svg" title="JS" alt="JS" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-plain.svg" title="Docker" alt="Docker" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" title="MySQL" alt="MySQL" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/jenkins/jenkins-original.svg" title="Jenkins" alt="Jenkins" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/nginx/nginx-original.svg" title="NGINX" alt="NGINX" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/rabbitmq/rabbitmq-original.svg" title="RabbitMQ" alt="RabbitMQ" width="6%" height="6%"/>&nbsp;    
-</div>
-<div align="center">
-    <img src="https://github.com/devicons/devicon/blob/master/icons/fastapi/fastapi-plain.svg" title="FastAPI" alt="FastAPI" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/django/django-plain.svg" title="Django" alt="Django" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-plain.svg" title="Postman" alt="Postman" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/poetry/poetry-plain.svg" title="Poetry" alt="Poetry" width="6%" height="6%"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-plain.svg" title="PostgreSQL" alt="Postman" width="6%" height="6%"/>&nbsp;
-</div>
+<p align="center">
+  <img src="./assets/backend.svg" width="380" alt="Languages — Python, Go, C++. Backend — FastAPI, Django, Poetry. Data and messaging — PostgreSQL, MySQL, RabbitMQ.">
+  <img src="./assets/toolkit.svg" width="380" alt="Infrastructure and CI — Docker, Linux, NGINX, Jenkins. Web — JavaScript, HTML5, CSS3. Developer tools — Git, VS Code, Postman.">
+</p>
 
----
+<h3 align="center">GitHub activity</h3>
 
-<h1 align="center"> 
-    <a href="https://vk.com/oidaho" target="_blank">
-        <img alt="Static Badge" src="https://img.shields.io/badge/Ruslan%20Bashinskii-ff64da?style=flat-square&logo=vk&logoColor=white&label=VK&link=https%3A%2F%2Fvk.com%2Foidaho">
-    </a>
-    <a href="https://t.me/Oidaho" target="_blank">
-        <img alt="Static Badge" src="https://img.shields.io/badge/%40Oidaho-ff64da?style=flat-square&logo=telegram&logoColor=white&label=Telegram&link=https%3A%2F%2Ft.me%2FOidaho">
-    </a>
-    <br>
-    <a href="https://github.com/Oidaho" target="_blank">
-        <img src="https://komarev.com/ghpvc/?username=Oidaho&color=ff64da&style=flat-square&base=1000">
-    </a>
-    <a href="https://github.com/Oidaho?tab=followers" target="_blank">
-        <img src="https://img.shields.io/github/followers/Oidaho?label=Followers&style=flat-square&color=ff64da" alt="GitHub Badge">
-    </a>
-</h1>
+<p align="center">
+  <a href="https://github.com/Oidaho?tab=repositories"><img width="380" alt="GitHub overview — stars, commits, pull requests, issues and repositories" src="https://github-readme-stats.vercel.app/api?username=Oidaho&amp;custom_title=GitHub%20overview&amp;show_icons=true&amp;hide_rank=true&amp;card_width=380&amp;line_height=30&amp;hide_border=true&amp;bg_color=151515&amp;title_color=F6F8FA&amp;text_color=D0D5DB&amp;icon_color=A4AAB2&amp;disable_animations=true"></a>
+  <img width="380" alt="Commits by hour of day (UTC+10)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Oidaho&amp;theme=dark&amp;utcOffset=10">
+  <br>
+  <picture>
+    <source media="(max-width: 580px)" srcset="https://streak-stats.demolab.com/?user=Oidaho&amp;mode=weekly&amp;card_width=462&amp;card_height=180&amp;disable_animations=true&amp;hide_border=true&amp;border_radius=6&amp;background=151515&amp;stroke=393D42&amp;ring=C9CFD6&amp;fire=E1E4E8&amp;currStreakNum=F8F9FB&amp;sideNums=F8F9FB&amp;currStreakLabel=E2E6EB&amp;sideLabels=CCD0D5&amp;dates=A4AAB2&amp;date_format=j%20M%5B%20Y%5D">
+    <img width="764" alt="Total contributions, current and longest weekly streaks" src="https://streak-stats.demolab.com/?user=Oidaho&amp;mode=weekly&amp;card_width=676&amp;card_height=180&amp;disable_animations=true&amp;hide_border=true&amp;border_radius=6&amp;background=151515&amp;stroke=393D42&amp;ring=C9CFD6&amp;fire=E1E4E8&amp;currStreakNum=F8F9FB&amp;sideNums=F8F9FB&amp;currStreakLabel=E2E6EB&amp;sideLabels=CCD0D5&amp;dates=A4AAB2&amp;date_format=j%20M%5B%20Y%5D">
+  </picture>
+</p>
 
-
-
+<p align="center">
+  <a href="https://github.com/Oidaho?tab=followers"><img src="https://img.shields.io/github/followers/Oidaho?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;labelColor=24272B&amp;color=474C53" alt="GitHub followers"></a>
+  <img src="https://komarev.com/ghpvc/?username=Oidaho&amp;label=Views&amp;color=474C53&amp;style=for-the-badge" alt="Profile views">
+</p>
